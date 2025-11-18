@@ -1,38 +1,60 @@
-.App {
+.app-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 32px;
+  background-color: #f8fafc;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.09);
+}
+
+.app-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2563eb;
+  margin-bottom: 24px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.inputs-group {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.number-input {
+  padding: 8px;
+  border: 1px solid #93c5fd;
+  border-radius: 6px;
+  width: 120px;
+  font-size: 1rem;
+}
+
+.buttons-group {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.calc-btn {
+  background: #2563eb;
   color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
 }
 
-.App-link {
-  color: #61dafb;
+.calc-btn:hover {
+  background: #1e3a8a;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.result {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #059669;
+  font-weight: bold;
 }
